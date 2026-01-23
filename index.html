@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content">
+        <div class="leftside">
+            <div class="banner">
+             <img class="logo" src="odin-lined.png" alt="odin logo">
+          <h1>ODIN</h1>
+            </div>
+        </div>
+        <div class="rightside">
+         <section class="first">
+            <h3>This is not a real online Service! You know you need something like this in your life to help you realize
+                your deepest dreams.Sign up <em>now</em> to get started.
+            </h3>
+            <h3>You know you want to.</h3>
+         </section>
+         <section class="second" >
+            <h3>Let's do this!</h3>
+            <form action="" method="post" data-netlify="true">
+                <div class="left">
+                   <label for="fname">FIRST NAME:
+                    <input type="text" name="fname" id="fname">
+             </label>
+                 <label for="email">EMAIL:
+                     <input type="email" name="email" id="email">
+             </label>
+              <label for="password">PASSWORD:
+                <input type="password" name="password" id="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+             </label>
+                </div>
+                <div class="right">
+                   <label for="lname">LAST NAME:
+                     <input type="text" name="lname" id="lname">
+             </label>
+               <label for="num">PHONE NUMBER:
+             <input type="number" name="num" id="num">
+             </label>
+               <label for="confirm_password">CONFIRM PASSWORD:
+                <input type="password" name="confirm_password" id="confirm_password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+             </label>
+                </div>
+            </form>
+        </section>
+        <section class="third">
+           <input type="submit" value="CREATE ACCOUNT">
+        <h4>Already have an account?Log <a href="https://www.theodinproject.com/paths">in</a></h4>
+        </section>
+        </div>
+    </div>
+</body>
+</html>
